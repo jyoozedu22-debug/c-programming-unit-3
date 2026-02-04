@@ -1,0 +1,32 @@
+// write a c program to define a structure and access its members
+#include <stdio.h>
+struct student 
+{ 
+    int id;
+    char name[20];
+float marks;
+};
+int main() 
+{
+    struct student s1={101,"AAA",95.5};
+    struct student s2={102,"BBB",90};
+    printf("student1 details");
+    printf("IDNO:%d\n",s1.id);
+     printf("name:%s\n",s1.name);
+      printf("marks:%f\n",s1.marks);
+       printf("student 2 details");
+        printf("IDNO:%d\n",s2.id);
+     printf("name:%s\n",s2.name);
+      printf("marks:%f\n",s2.marks);
+    return 0;
+}
+
+
+output:
+
+student1 detailsIDNO:101
+name:AAA
+marks:95.500000
+student 2 detailsIDNO:102
+name:BBB
+marks:90.000000

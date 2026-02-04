@@ -1,0 +1,31 @@
+// write a c program to define a structure using typedef
+#include <stdio.h>
+typedef struct
+{ 
+    int id;
+    char name[20];
+float marks;
+}student;
+int main() 
+{
+     student s1 ;
+    student s2 ;
+    
+    printf(" enter student1 details");
+    scanf("%d %s %f",&s1.id, &s1.name, &s1.marks);
+     
+       printf(" enter student 2 details");
+        scanf("%d %s %f",&s2.id, &s2.name, &s2.marks);
+    return 0;
+}
+ output
+
+ enter student1 details
+103
+joe
+97
+ enter student 2 details
+117
+rajuu
+98
+

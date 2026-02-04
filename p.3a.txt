@@ -1,0 +1,28 @@
+Program 3a: Program to Store and Display Multiple Student Records Using Array of Structures
+
+#include <stdio.h>
+struct student
+{
+    int id;
+    float mark;
+    char name[20];
+};
+int main()
+{ struct student s1[2] = {
+    {101, 50, "AA"},
+    {102, 80, "BB"}
+};
+for(int i=0;i<2;i++)
+   { printf("id:%d\n mark:%f\n name:%s\n",s1[i].id,s1[i].mark,s1[i].name);}
+    return 0;
+}
+
+id:101
+ mark:50.000000
+ name:AA
+id:102
+ mark:80.000000
+ name:BB
+
+
+=== Code Execution Succe
